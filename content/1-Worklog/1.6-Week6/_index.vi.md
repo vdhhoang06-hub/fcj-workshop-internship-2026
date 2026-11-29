@@ -1,58 +1,27 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-11-09
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 6
 
-### Mục tiêu tuần 6:
+* Học các học phần còn lại của khóa **AWS Cloud Practitioner Essentials**: Tính phí & Hỗ trợ (Pricing & Support), Chuyển đổi & Đổi mới (Migration & Innovation) và Hành trình Đám mây (Cloud Journey).
+* Nắm vững 6 trụ cột của **AWS Well-Architected Framework**.
+* Ôn tập tổng hợp toàn bộ kiến thức khóa học để sẵn sàng cho bài đánh giá cuối khóa **AWS Cloud Practitioner Essentials**.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Các công việc đã triển khai trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| Thứ 2 – Thứ 3 | - Học chương Tính phí & Hỗ trợ (AWS Pricing Calculator, Free Tier, Consolidated Billing, các gói AWS Support) và chương Chuyển đổi & Đổi mới (AWS CAF, chiến lược Migration, tổng quan AI/ML trên AWS) | 09/11/2026 | 10/11/2026 | [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| Thứ 4 – Thứ 5 | - Học chương Hành trình Đám mây và 6 trụ cột của **AWS Well-Architected Framework** (Vận hành xuất sắc, Bảo mật, Độ tin cậy, Hiệu năng, Tối ưu chi phí, Bền vững) | 11/11/2026 | 12/11/2026 | [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) |
+| Thứ 6 | - Hệ thống hóa toàn bộ ghi chú các chương của khóa **AWS Cloud Practitioner Essentials** để chuẩn bị làm bài kiểm tra tổng kết | 13/11/2026 | 13/11/2026 | [AWS Skill Builder](https://skillbuilder.aws/) |
 
+### Kết quả đạt được tuần 6
 
-### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Nắm chắc các mô hình tính phí, gói hỗ trợ và chiến lược chuyển đổi lên đám mây trên AWS.
+* Hiểu rõ 6 trụ cột của **AWS Well-Architected Framework** làm tiêu chuẩn tham chiếu khi thiết kế hệ thống.
+* Hoàn tất ôn tập tổng hợp, sẵn sàng hoàn thành bài đánh giá nhận chứng nhận **AWS Cloud Practitioner Essentials** vào đầu Tuần 7.

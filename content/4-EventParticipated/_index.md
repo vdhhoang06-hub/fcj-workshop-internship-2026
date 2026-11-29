@@ -1,44 +1,40 @@
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-10-01
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+During my internship journey with **First Cloud AI Journey (FCAJ)**, I actively participated in technical and community events organized by AWS, partners, and the FCAJ community. Each event broadened my perspective on cloud computing, Agentic AI in software engineering, Serverless architectures, and open-source culture, while giving me practical lessons to apply to my studies and career orientation.
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+### Summary of Attended Events
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
-
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
-
-&emsp;**Date & Time:** 09:00, August 13, 2025  
-
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
-
-&emsp;**Role:** Attendee  
+#### [Event 1: BUILDRATHON KICKOFF – CODE THE FUTURE WITH CMC GLOBAL](4.1-event1/)
+&emsp; **Date & Time:** Saturday, September 26, 2026, from 09:00 to 12:00  
+&emsp; **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City  
+&emsp; **Role:** Attendee  
+&emsp; **Highlights:** Cloud computing trends in Vietnam, enterprise AI Assistant applications with CMC Global, and product-driven engineering mindset.
 
 ---
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+#### [Event 2: AWS Cloud & AI Day Hanoi – Watch Party](4.2-event2/)
+&emsp; **Date & Time:** Tuesday, September 29, 2026, from 09:00 to 17:00  
+&emsp; **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City  
+&emsp; **Role:** Attendee  
+&emsp; **Highlights:** Agentic AI in SDLC, AI-Driven Development Lifecycle (AI-DLC), Kiro & Spec-driven Development, AWS Security Agent, AI anti-patterns, MCP Servers & Knowledge Servers, and AI-driven Root Cause Analysis.
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+---
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+#### [Event 3: First Cloud AI Journey – Community Day (FCAJ Community Day)](4.3-event3/)
+&emsp; **Date & Time:** Saturday, October 31, 2026, from 08:30 to 12:30  
+&emsp; **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City  
+&emsp; **Role:** Attendee  
+&emsp; **Highlights:** AWS learning roadmap & student benefits, Software Factory with Agentic AI, Serverless Web Game internship lessons, AWS Lambda Web Function/Adapter, Asynchronous architectures with Amazon SQS, and Open Source contribution.
 
-&emsp;**Role:** Attendee  
+---
+
+#### [Event 4: Event on November 24, 2026 *(To be updated)*](4.4-event4/)
+&emsp; **Date & Time:** Tuesday, November 24, 2026  
+&emsp; **Role:** Attendee  
+&emsp; **Status:** Detailed summary and check-in photos will be added shortly.

@@ -1,57 +1,27 @@
 ---
 title: "Week 3 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-19
+weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 3 Objectives
 
-### Week 3 Objectives:
+* Explore AWS managed database services (relational and NoSQL) and understand their use cases.
+* Learn AWS monitoring, logging, and the AWS Shared Responsibility Model.
+* Prepare a structured study roadmap on AWS Skill Builder aligned with both cloud fundamentals and Data Engineering.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon – Wed | - Studied AWS Database service categories: comparing Amazon RDS (relational) and Amazon DynamoDB (NoSQL) <br> - Learned the AWS Shared Responsibility Model (security *of* the cloud vs. security *in* the cloud) | 19/10/2026 | 21/10/2026 | [AWS Cloud Databases Overview](https://aws.amazon.com/products/databases/) <br> [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/) |
+| Thu | - Self-study session at FCAJ: reviewed Amazon CloudWatch (metrics, logs, alarms) and AWS CloudTrail (auditing API activity) <br> - Reviewed notes from previous AWS Study Group labs and outlined my upcoming AWS Skill Builder course plan | 22/10/2026 | 22/10/2026 | [Amazon CloudWatch Docs](https://docs.aws.amazon.com/cloudwatch/) <br> [AWS Skill Builder](https://skillbuilder.aws/category/getstarted) |
+| Fri | - Summarized Week 3 study notes and compared traditional on-premises infrastructure with AWS Cloud deployment models | 23/10/2026 | 23/10/2026 | [AWS Cloud Concepts](https://aws.amazon.com/what-is-cloud-computing/) |
 
+### Week 3 Achievements
 
-### Week 3 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Distinguished clearly between relational (**Amazon RDS**) and NoSQL (**Amazon DynamoDB**) database services on AWS and when to apply each model.
+* Understood the **AWS Shared Responsibility Model** and the complementary roles of **Amazon CloudWatch** (operational monitoring) and **AWS CloudTrail** (governance and auditing).
+* Prepared a clear study plan to begin formal courses on **AWS Skill Builder** in Week 4.

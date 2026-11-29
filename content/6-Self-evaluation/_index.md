@@ -1,39 +1,39 @@
 ---
-title: "Self-Assessment"
-date: 2024-01-01
+title: "Self-evaluation"
+date: 2026-11-29
 weight: 6
 chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+During my internship as an **FCJ Cloud Intern** at **Amazon Web Services Vietnam Co., Ltd.** (from **October 1, 2026** to **December 31, 2026**), I have had a valuable opportunity to bridge my **Data Engineering** studies at Ho Chi Minh City University of Technology and Engineering (HCMUTE) with real-world cloud computing practices on AWS.
 
-During my internship at **[Company/Organization Name]** from **[start date]** to **[end date]**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
-I participated in **[briefly describe the main project or task]**, through which I improved my skills in **[list skills: programming, analysis, reporting, communication, etc.]**.  
+Throughout the first eight weeks of the internship, I built a solid foundation in core AWS services (IAM, EC2, VPC, S3, RDS, DynamoDB, Budgets, and CLI), completed two AWS Skill Builder courses (**AWS Cloud Practitioner Essentials** and **Data Engineering on AWS - Foundations**), actively earned starter badges on **AWS Builder Center**, and attended technical community events including **Buildrathon Kickoff with CMC Global**, **AWS Cloud & AI Day Hanoi – Watch Party**, **FCAJ Community Day**, and **Event 4 (24/11)**. I am currently collaborating with my teammates to finalize our group's Proposal, Blogs, and Workshop during the final stage of the internship.
 
-In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
+Below is my objective self-evaluation across the program's criteria:
 
-To objectively reflect on my internship period, I would like to evaluate myself based on the following criteria:
+### Criteria-Based Self-Evaluation
 
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional knowledge & skills** | Understanding of the field, applying knowledge in practice, proficiency with tools, work quality | ✅    | ☐    | ☐       |
-| 2   | **Ability to learn**                | Ability to absorb new knowledge and learn quickly                                                | ☐    | ✅    | ☐       |
-| 3   | **Proactiveness**                   | Taking initiative, seeking out tasks without waiting for instructions                            | ✅    | ☐    | ☐       |
-| 4   | **Sense of responsibility**         | Completing tasks on time and ensuring quality                                                    | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Adhering to schedules, rules, and work processes                                                 | ☐    | ☐    | ✅       |
-| 6   | **Progressive mindset**             | Willingness to receive feedback and improve oneself                                              | ☐    | ✅    | ☐       |
-| 7   | **Communication**                   | Presenting ideas and reporting work clearly                                                      | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Working effectively with colleagues and participating in teams                                   | ✅    | ☐    | ☐       |
-| 9   | **Professional conduct**            | Respecting colleagues, partners, and the work environment                                        | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving skills**          | Identifying problems, proposing solutions, and showing creativity                                | ☐    | ✅    | ☐       |
-| 11  | **Contribution to project/team**    | Work effectiveness, innovative ideas, recognition from the team                                  | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | General evaluation of the entire internship period                                               | ✅    | ☐    | ☐       |
+| No. | Criterion | Good | Fair | Average | Specific Comments |
+| --- | --- | :---: | :---: | :---: | --- |
+| 1 | **Professional Knowledge** | ✅ | ☐ | ☐ | Built solid foundational cloud knowledge across Compute, Storage, Networking, Database, Security, and Cost Management. Completed both **AWS Cloud Practitioner Essentials** and **Data Engineering on AWS - Foundations**, connecting AWS services (S3 Data Lake, Glue, Athena, Redshift) directly to my Data Engineering major. |
+| 2 | **Self-learning & Research Ability** | ✅ | ☐ | ☐ | Proactively utilized AWS Study Group, AWS Skill Builder, AWS Builder Center, and official AWS documentation. Actively took structured notes at technical events and identified unfamiliar concepts (such as Token Creep, Model Drift, and MCP Servers) for independent follow-up study. |
+| 3 | **Proactiveness** | ☐ | ✅ | ☐ | Regularly stayed on top of onboarding tasks, AWS account & Budgets setup, event participation, and self-paced courses. I aim to become even more proactive in raising technical questions early and taking on larger hands-on implementation tasks during the upcoming Workshop phase. |
+| 4 | **Discipline & Compliance** | ✅ | ☐ | ☐ | Strictly adhered to FCAJ workplace regulations, office conduct guidelines, reporting standards, and AWS Free Tier resource management practices. Maintained punctuality for study sessions and community events. |
+| 5 | **Communication Skills** | ☐ | ✅ | ☐ | Communicated politely, clearly, and respectfully when asking mentors for guidance and syncing with teammates. I still want to improve my confidence in presenting technical architectures and expressing complex engineering ideas more concisely. |
+| 6 | **Teamwork** | ✅ | ☐ | ☐ | Maintained a positive, cooperative, and harmonious attitude with everyone in the team and office without conflicts. Shared useful notes and Student Verification guidance from events with peers to support collective learning. |
+| 7 | **Problem-solving Capability** | ☐ | ✅ | ☐ | Learned to approach engineering challenges starting from practical requirements and real-world constraints (cost, security, Least Privilege, decoupling). I still need more hands-on troubleshooting practice in live cloud deployments and log/metric debugging. |
+| 8 | **Contribution to Workshop** | ☐ | ✅ | ☐ | Actively researched the official sample structure, AWS Data Engineering architectures, and Serverless/IaC best practices to prepare for our group Proposal, Blogs, and Workshop. This section will be updated further once our team completes full implementation and testing in Weeks 9–12. |
+| 9 | **Overall Evaluation** | ☐ | ✅ | ☐ | Made steady, genuine progress in both AWS cloud fundamentals and professional workplace conduct, while clearly recognizing concrete technical areas to strengthen before finishing the internship. |
 
-### Needs Improvement
+### Key Strengths
 
-* Strengthen discipline and strictly comply with the rules and regulations of the company or any organization  
-* Improve problem-solving thinking  
-* Enhance communication skills in both daily interactions and professional contexts, including handling situations effectively
+* **Strong learning discipline:** Consistently studied official AWS courses and earned completion certificates for both *AWS Cloud Practitioner Essentials* and *Data Engineering on AWS - Foundations*.
+* **Professional attitude & respect:** Maintained strict compliance with FCAJ regulations, listened attentively to feedback from mentors, and worked harmoniously with fellow interns.
+* **Honest, structured documentation:** Kept clear, factual notes from weekly learning sessions and technical events without fabricating unverified details.
+
+### Areas for Improvement & Action Plan
+
+* **Deepen hands-on cloud & IaC implementation:** Move beyond foundational courses to deploy full end-to-end cloud and data pipelines using **AWS CDK / CloudFormation**, **AWS Glue**, **Amazon SQS**, and **AWS Lambda**, following strict Least Privilege and clean-up practices.
+* **Sharpen troubleshooting & observability skills:** Practice diagnosing real deployment issues using **Amazon CloudWatch** logs, metrics, and alarms during our upcoming team Workshop.
+* **Strengthen technical communication & presentation:** Practice explaining architectural trade-offs and cost estimations more confidently during team reviews and mentor Q&A sessions.

@@ -1,125 +1,58 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Sự kiện 2"
+date: 2026-09-29
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# AWS Cloud & AI Day Hanoi – Watch Party
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+### 1. Thông tin sự kiện
+* **Tên sự kiện:** AWS Cloud & AI Day Hanoi – Watch Party
+* **Thời gian:** Thứ Ba, ngày 29/09/2026, từ 09:00 đến 17:00
+* **Địa điểm:** Tầng 26, tòa nhà Bitexco Financial Tower, số 2 đường Hải Triều, TP. Hồ Chí Minh
+* **Vai trò tham gia:** Người tham dự
 
-### Mục Đích Của Sự Kiện
+### 2. Mục tiêu và vai trò tham gia
+Em tham gia sự kiện với vai trò người tham dự, theo dõi xuyên suốt các phiên chia sẻ về AWS Cloud, trí tuệ nhân tạo (AI), quy trình phát triển phần mềm và các công cụ hỗ trợ xây dựng ứng dụng. Trong quá trình tham dự, em chủ động ghi chép lại những nội dung và thuật ngữ quan trọng nhằm phục vụ việc tự học và định hướng nghề nghiệp.
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+### 3. Nội dung chính tiếp thu
 
-### Danh Sách Diễn Giả
+#### 3.1. Opening Keynote
+Phiên khai mạc giới thiệu những ứng dụng của điện toán đám mây và AI trong hoạt động phát triển công nghệ, đồng thời chia sẻ các ví dụ thực tế về việc doanh nghiệp ứng dụng AWS để cải tiến quy trình và hỗ trợ hoạt động kinh doanh. Qua phiên này, em có thêm góc nhìn về vai trò nền tảng của đám mây trong việc xây dựng, vận hành hệ thống công nghệ, cũng như tầm quan trọng của việc kết hợp công nghệ với năng lực con người trong quá trình chuyển đổi bằng AI.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+#### 3.2. Building Software Like Never Before with Agentic AI
+Phiên trình bày tập trung vào việc ứng dụng AI có khả năng thực hiện các tác vụ theo mục tiêu (**Agentic AI**) trong phát triển phần mềm. Các nội dung trọng tâm bao gồm quy trình phát triển phần mềm (**SDLC**), kiểm thử và đảm bảo chất lượng (**Testing & QA**), triển khai phần mềm (**Deployment**) cùng vai trò của các công cụ AI trong từng giai đoạn. Em nhận thấy ứng dụng AI không chỉ dừng ở hỗ trợ viết mã mà còn gắn với nhiều công đoạn khác nhau; tuy nhiên, kết quả vẫn cần được kiểm tra và đánh giá kỹ trước khi đưa vào sử dụng.
 
-### Nội Dung Nổi Bật
+#### 3.3. From Sprints to AI-Native Delivery: TCBS' Transformation of SDLC
+Phiên chia sẻ đề cập đến quá trình chuyển đổi quy trình phát triển phần mềm theo hướng ứng dụng AI. Qua nội dung chương trình và ghi chú, em tìm hiểu thêm về **AI-Driven Development Lifecycle (AI-DLC)** và cách tiếp cận phát triển phần mềm dựa trên đặc tả (**Spec-driven Development**).
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Bên cạnh đó, em ghi nhận **Kiro** là công cụ hỗ trợ kỹ thuật phần mềm gắn với việc xây dựng đặc tả và hỗ trợ phát triển, kiểm thử, cùng phương pháp **Property-based Testing** (kiểm thử dựa trên các thuộc tính hoặc điều kiện tổng quát mà chương trình cần đáp ứng). Những nội dung này cho thấy dù AI hỗ trợ nhiều công đoạn trong SDLC, việc xác định yêu cầu rõ ràng và kiểm thử nghiêm ngặt vẫn giữ vai trò then chốt.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+#### 3.4. AWS Security Agent: Proactive AppSec from Design to Deployment
+Phiên trình bày giới thiệu **AWS Security Agent** và việc ứng dụng AI hỗ trợ bảo mật ứng dụng, bao gồm đánh giá bảo mật, xây dựng mô hình đe dọa (**Threat Modeling**) và rà soát mã nguồn trên toàn bộ kho mã (**Full Repository Code Review**). Qua đó, em hiểu rằng bảo mật cần được quan tâm xuyên suốt từ khâu thiết kế đến triển khai thay vì chỉ kiểm tra ở giai đoạn cuối; công cụ tự động giúp phát hiện sớm vấn đề, nhưng kỹ sư vẫn cần đánh giá phù hợp trước khi ra quyết định xử lý.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### 3.5. Tackling Anti-patterns with AI-Driven Development Lifecycle (AI-DLC)
+Phiên này tập trung vào AI-DLC và những sai lầm cần tránh khi đưa AI vào quy trình phát triển phần mềm. Em đặc biệt chú ý đến hiện tượng **hallucination** (AI tạo ra thông tin hoặc kết quả không chính xác).
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+Ngoài ra, em ghi nhận ba khái niệm là **Token Creep**, **Model Drift** và **Uncached Calls** để tiếp tục nghiên cứu sâu hơn sau sự kiện do ghi chú trực tiếp chưa đủ chi tiết về ngữ cảnh định nghĩa đầy đủ của diễn giả. Điểm cốt lõi em rút ra là việc ứng dụng AI cần đi kèm quy trình kiểm thử, đánh giá và theo dõi chặt chẽ để hạn chế sai sót.
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### 3.6. Supercharging AI Coding with MCP Servers and Your Knowledge Servers
+Phiên chia sẻ giới thiệu cách dùng **MCP Server** và các nguồn tri thức để mở rộng năng lực cho công cụ lập trình AI, với các thành phần đáng chú ý như **AWS MCP Server**, **AWS Toolkit**, **Knowledge Base**, **Vector Database** và **Graph Database**. Em tìm hiểu thêm về cách kết nối công cụ AI với nguồn dữ liệu bên ngoài để cung cấp đúng ngữ cảnh cho tác vụ, đồng thời nhận thấy việc tổ chức kho tri thức và kiểm soát quyền truy cập là yếu tố rất quan trọng.
 
-#### Domain-Driven Design (DDD)
+#### 3.7. From Symptom to Source: AI-Driven Root Cause Analysis in Minutes
+Theo nội dung chương trình, phiên này đề cập đến việc sử dụng AI hỗ trợ phân tích nguyên nhân gốc rễ sự cố (**Root Cause Analysis**) trong vận hành hệ thống phần mềm. Do phần ghi chú cuối ngày chưa bao quát hết các bước kỹ thuật chi tiết, em ghi nhận chủ đề chính để tiếp tục tự tìm hiểu thêm từ tài liệu chính thức của AWS.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### 4. Hình ảnh check-in chứng minh tham gia
 
-#### Event-Driven Architecture
+![Ảnh check-in Sự kiện 2 - AWS Cloud & AI Day Hanoi Watch Party](/images/4-EventParticipated/event2-checkin.png)
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+### 5. Bài học rút ra và đóng góp cá nhân
 
 #### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+* Em được tiếp cận bức tranh tổng thể về xu hướng ứng dụng AI trong toàn bộ vòng đời phát triển phần mềm — từ đặc tả, viết mã, kiểm thử đến bảo mật và phân tích sự cố — và hiểu rằng AI chỉ thực sự hiệu quả khi đi cùng quy trình kiểm tra, đánh giá và kiểm soát chặt chẽ.
 
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+#### Đóng góp cá nhân
+* Trong suốt cả ngày tham dự sự kiện, em chủ động ghi chép cẩn thận các thuật ngữ, công cụ và nội dung trọng tâm, phân tách rõ phần đã nắm chắc và các khái niệm cần tự tra cứu thêm.
+* Những ghi chép này giúp em xác định rõ danh mục chủ đề cần học sâu hơn trong thời gian thực tập, đặc biệt là **AWS Cloud**, **SDLC**, **AI-DLC**, **Kiro** và **MCP Server**.

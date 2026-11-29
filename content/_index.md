@@ -1,44 +1,42 @@
 ---
 title: "Internship Report"
-date: 2024-01-01
+date: 2026-10-01
 weight: 1
 chapter: false
 ---
 
-    
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+### Student Information
 
-### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full Name:** Vu Duc Hoang
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Phone Number:** 0797930611
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Email:** vdh.hoang06@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering (HCMUTE)
 
-&emsp; **Major:** Information Technology
+&emsp; **Major:** Data Engineering
 
-&emsp; **Class:** AWS082025
+&emsp; **Class:** 23133A
 
-&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+&emsp; **Student ID:** 23133025
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Position:** FCJ Cloud Intern
 
-![Your profile picture](/images/avatar.png)
+&emsp; **Internship Duration:** From October 1, 2026 to December 31, 2026
+
+![Vu Duc Hoang Profile Picture](/images/avatar.png)
 
 ### Report Content
 
-1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
-3.  [BlogsPosted](3-BlogsPosted/)
-4.  [Events Participated](4-EventParticipated/)
-5.  [Workshop](5-Workshop/)
-6.  [Self-evaluation](6-Self-evaluation/)
-7.  [Sharing and Feedback](7-Feedback/)
+1. [Worklog](1-Worklog/)
+2. [Proposal](2-Proposal/) *(To be updated)*
+3. [Blogs Posted](3-BlogsPosted/) *(To be updated)*
+4. [Events Participated](4-EventParticipated/)
+5. [Workshop](5-Workshop/) *(To be updated)*
+6. [Self-evaluation](6-Self-evaluation/)
+7. [Sharing and Feedback](7-Feedback/)

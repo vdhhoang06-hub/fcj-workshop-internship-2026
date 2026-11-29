@@ -1,59 +1,28 @@
 ---
 title: "Worklog Tuần 2"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 2
 
-### Mục tiêu tuần 2:
+* Củng cố kiến thức và thói quen thực hành bảo mật với AWS Identity and Access Management (IAM).
+* Tìm hiểu sâu hơn về các dịch vụ tính toán, mạng và lưu trữ cốt lõi: Amazon EC2, Amazon VPC và Amazon S3.
+* Rèn luyện thói quen ghi chép hệ thống và kiểm tra dọn dẹp tài nguyên sau khi học để bảo đảm an toàn chi phí.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Các công việc đã triển khai trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| Thứ 2 – Thứ 3 | - Ôn tập chuyên sâu về AWS IAM: User, Group, Role, Policy và nguyên tắc đặc quyền tối thiểu (Least Privilege) <br> - Cấu hình bảo mật MFA và rà soát các khuyến nghị bảo mật cho tài khoản AWS cá nhân | 12/10/2026 | 13/10/2026 | [Lab AWS IAM](https://000002.awsstudygroup.com/) <br> [Tài liệu AWS IAM](https://docs.aws.amazon.com/iam/) |
+| Thứ 4 – Thứ 5 | - Tìm hiểu nền tảng Amazon EC2: các dòng instance, AMI, Key Pair, Security Group và ổ đĩa Amazon EBS <br> - Tìm hiểu khái niệm mạng trên Amazon VPC: dải địa chỉ CIDR, Public/Private Subnet, Internet Gateway và Route Table | 14/10/2026 | 15/10/2026 | [AWS Study Group](https://cloudjourney.awsstudygroup.com/) <br> [Tài liệu Amazon EC2](https://docs.aws.amazon.com/ec2/) |
+| Thứ 6 | - Tìm hiểu dịch vụ lưu trữ đối tượng Amazon S3: Bucket, Object, các lớp lưu trữ (Storage Classes), Versioning và phân quyền truy cập <br> - Kiểm tra chi phí sử dụng trên AWS Budgets nhằm bảo đảm không phát sinh chi phí ngoài kế hoạch | 16/10/2026 | 16/10/2026 | [Tài liệu Amazon S3](https://docs.aws.amazon.com/s3/) |
 
+### Kết quả đạt được tuần 2
 
-### Kết quả đạt được tuần 2:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Hình thành thói quen quản trị bảo mật tài khoản AWS chuẩn ngay từ đầu (bật MFA, hạn chế dùng Root user, nắm rõ cách phân tách IAM User và IAM Role).
+* Hiểu rõ mối liên hệ giữa **Amazon EC2**, **VPC**, **Security Group** và **EBS** trong việc triển khai máy chủ trên đám mây.
+* Nắm vững vai trò và đặc điểm của **Amazon S3** — dịch vụ lưu trữ nền tảng đặc biệt quan trọng cho hướng Data Lake trong chuyên ngành Kỹ thuật Dữ liệu của em.
+* Duy trì kiểm tra tài nguyên và theo dõi chi phí đều đặn qua **AWS Budgets**.

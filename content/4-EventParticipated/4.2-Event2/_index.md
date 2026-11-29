@@ -1,126 +1,55 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-09-29
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# AWS Cloud & AI Day Hanoi – Watch Party
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+### 1. Event Information
+* **Event Name:** AWS Cloud & AI Day Hanoi – Watch Party
+* **Date & Time:** Tuesday, September 29, 2026, from 09:00 to 17:00
+* **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+* **Role:** Attendee
 
-### Event Objectives
+### 2. Participation Purpose & Role
+I joined the Watch Party as an attendee, following full-day sessions on AWS Cloud, Artificial Intelligence (AI), modern software development lifecycles, and developer productivity tools. Throughout the program, I carefully documented key concepts, terminology, and architectures to support my ongoing learning and career direction.
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+### 3. Key Takeaways & Content Learned
 
-### Speakers
+#### 3.1. Opening Keynote
+The opening keynote highlighted how cloud computing and AI drive modern technology innovation, supported by enterprise examples of adopting AWS to streamline processes and enable business growth. Through this session, I gained a clearer appreciation of the cloud's foundational role in building and operating scalable systems, as well as the necessity of combining AI tools with human engineering judgment.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+#### 3.2. Building Software Like Never Before with Agentic AI
+This session focused on applying goal-driven AI (**Agentic AI**) across software engineering. Key areas covered included the Software Development Lifecycle (**SDLC**), **Testing & QA**, **Deployment**, and how AI tooling integrates into each phase. I realized that AI in software development extends far beyond code completion—it can assist across multiple stages of the lifecycle, though human verification and evaluation remain critical before shipping changes.
 
-### Key Highlights
+#### 3.3. From Sprints to AI-Native Delivery: TCBS' Transformation of SDLC
+This talk examined how organizations transform their software delivery processes toward AI-native workflows. I learned about **AI-Driven Development Lifecycle (AI-DLC)** and **Spec-driven Development**. I also noted **Kiro** as a software engineering assistant tied closely to authoring specifications and supporting development and testing workflows, alongside **Property-based Testing**—a verification method focused on checking general invariants and properties a program must satisfy. This session emphasized that even with AI assistance across the SDLC, clear specification and rigorous testing remain essential.
 
-#### Identifying the drawbacks of legacy application architecture
+#### 3.4. AWS Security Agent: Proactive AppSec from Design to Deployment
+This session introduced **AWS Security Agent** and AI-assisted application security practices, including security assessments, **Threat Modeling**, and **Full Repository Code Review**. It reinforced the principle that security must be integrated continuously from initial design through deployment rather than left to the final stage. Automated security tools help surface potential risks early, while engineers remain responsible for reviewing and prioritizing remediation decisions.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+#### 3.5. Tackling Anti-patterns with AI-Driven Development Lifecycle (AI-DLC)
+This session explored common pitfalls to avoid when integrating AI into software development. I paid close attention to **hallucination**, where AI produces plausible-sounding yet inaccurate outputs. I also noted three important concepts for further study: **Token Creep**, **Model Drift**, and **Uncached Calls**. Because my live notes did not capture the speakers' exact full definitions of these three terms in context, I flagged them as dedicated topics for follow-up research rather than making unverified assumptions. The core lesson was clear: AI-assisted engineering must be paired with structured evaluation, testing, and monitoring to minimize errors.
 
-#### Transitioning to modern application architecture – Microservices
+#### 3.6. Supercharging AI Coding with MCP Servers and Your Knowledge Servers
+This session discussed connecting AI coding tools to external capabilities and knowledge sources via **MCP Servers**. Key components noted included **AWS MCP Server**, **AWS Toolkit**, **Knowledge Base**, **Vector Database**, and **Graph Database**. I learned how providing external context and structured retrieval helps AI assistants execute tasks more accurately, while also recognizing that knowledge organization and access governance are vital whenever AI systems interact with external tools and data.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+#### 3.7. From Symptom to Source: AI-Driven Root Cause Analysis in Minutes
+Based on the event agenda, this session addressed using AI to accelerate incident Root Cause Analysis (RCA) in software operations. Since my notes for this final session were brief, I recorded the core theme faithfully as an area to explore further in AWS operations and observability, without adding unverified technical steps.
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+### 4. Check-in Photo Proof
 
-#### Domain-Driven Design (DDD)
+![Event 2 Check-in Photo - AWS Cloud & AI Day Hanoi Watch Party](/images/4-EventParticipated/event2-checkin.png)
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+### 5. Lessons Learned & Personal Contribution
 
-#### Event-Driven Architecture
+#### Lessons Learned
+* AI is transforming the entire software engineering lifecycle—from specification and coding to testing, proactive security, and incident analysis—but always requires sound validation, governance, and human oversight.
+* Clear specifications (Spec-driven Development), systematic testing (including Property-based Testing), and shift-left security are more important than ever in an AI-assisted engineering workflow.
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+#### Personal Contribution
+* Throughout the full-day Watch Party, I proactively documented technical terms, tools, and architectures—honestly distinguishing verified session takeaways from concepts requiring follow-up research.
+* These notes helped me build a focused follow-up study list covering **AWS Cloud**, **SDLC**, **AI-DLC**, **Kiro**, and **MCP Servers** to strengthen my technical foundation during the internship.

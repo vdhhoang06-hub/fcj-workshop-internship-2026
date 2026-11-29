@@ -1,57 +1,31 @@
 ---
 title: "Week 8 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-23
+weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 8 Objectives
 
-### Week 8 Objectives:
+* Complete the **Data Engineering on AWS - Foundations** course and earn the completion certificate on AWS Skill Builder (covering orchestration, data security, and governance).
+* Participate in Event 4 on Tuesday, November 24, 2026.
+* Consolidate my personal internship documentation (Worklog, Events Participated, Self-evaluation, Sharing & Feedback) and build my personal Hugo internship report website.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon | - Study session (23/11/2026): studied data pipeline orchestration (AWS Step Functions, Amazon MWAA), data security & governance (AWS Lake Formation, IAM, KMS), and earned the **Data Engineering on AWS - Foundations** Completion Certificate | 23/11/2026 | 23/11/2026 | [AWS Skill Builder](https://skillbuilder.aws/) <br> [AWS Lake Formation Docs](https://docs.aws.amazon.com/lake-formation/) |
+| Tue | - Participated in Event 4 (24/11/2026), took check-in proof photo and recorded initial notes for the upcoming full summary | 24/11/2026 | 24/11/2026 | [Event 4](/4-eventparticipated/4.4-event4/) |
+| Wed – Thu | - Reviewed study records across Weeks 1–8 and organized notes and check-in photos from all attended technical events <br> - Synced with team members on the upcoming Proposal, group Blogs, and Workshop plan | 25/11/2026 | 26/11/2026 | [FCAJ Project Content Rules](https://hcm-rules.awsfcaj.com/project/content) |
+| Fri | - Self-study session (27/11/2026): reviewed **AWS Cloud Practitioner Essentials** and **Data Engineering on AWS - Foundations** takeaways <br> - Configured my personal Hugo report repository and completed the bilingual Worklog, Events, Self-evaluation, and Feedback sections | 27/11/2026 | 27/11/2026 | [FCAJ Workshop Sample](https://workshop-sample.awsfcaj.com/) |
 
+### Week 8 Achievements
 
-### Week 8 Achievements:
+* **Successfully completed and earned the `Data Engineering on AWS - Foundations` Completion Certificate** on **November 23, 2026**:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+![Data Engineering on AWS - Foundations Completion Certificate](/images/1-Worklog/cert-data-engineering-aws-foundations.png)
 
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Participated in **Event 4** on November 24, 2026 (bringing total attended events beyond the mandatory minimum of 3 events).
+* Consolidated Weeks 1–8 progress and built the bilingual personal internship report website covering Student Profile, Worklog, Events Participated, Self-evaluation, and Sharing & Feedback, ready for upcoming team Proposal, Blogs, and Workshop updates.
