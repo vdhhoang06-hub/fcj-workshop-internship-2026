@@ -6,35 +6,74 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-During my internship journey with **First Cloud AI Journey (FCAJ)**, I actively participated in technical and community events organized by AWS, partners, and the FCAJ community. Each event broadened my perspective on cloud computing, Agentic AI in software engineering, Serverless architectures, and open-source culture, while giving me practical lessons to apply to my studies and career orientation.
-
-### Summary of Attended Events
-
-#### [Event 1: BUILDRATHON KICKOFF – CODE THE FUTURE WITH CMC GLOBAL](4.1-event1/)
-&emsp; **Date & Time:** Saturday, September 26, 2026, from 09:00 to 12:00  
-&emsp; **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City  
-&emsp; **Role:** Attendee  
-&emsp; **Highlights:** Cloud computing trends in Vietnam, enterprise AI Assistant applications with CMC Global, and product-driven engineering mindset.
+During my internship with **First Cloud AI Journey (FCAJ)**, I actively participated in technical and community events hosted by AWS, partner enterprises, and the FCAJ community. Below is an overview of the events I attended (meeting and exceeding the minimum requirement of 03 events), each including event details, key takeaways, check-in photo proof, and personal lessons learned. Click any event title to read the full detailed report.
 
 ---
 
-#### [Event 2: AWS Cloud & AI Day Hanoi – Watch Party](4.2-event2/)
-&emsp; **Date & Time:** Tuesday, September 29, 2026, from 09:00 to 17:00  
-&emsp; **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City  
-&emsp; **Role:** Attendee  
-&emsp; **Highlights:** Agentic AI in SDLC, AI-Driven Development Lifecycle (AI-DLC), Kiro & Spec-driven Development, AWS Security Agent, AI anti-patterns, MCP Servers & Knowledge Servers, and AI-driven Root Cause Analysis.
+### [Event 1: BUILDRATHON KICKOFF – CODE THE FUTURE WITH CMC GLOBAL](4.1-event1/)
+
+* **Event Name:** BUILDRATHON KICKOFF: CODE THE FUTURE WITH CMC GLOBAL
+* **Date & Time:** Saturday, September 26, 2026, from 09:00 to 12:00
+* **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+* **Role:** Attendee
+* **Key Content Learned:**
+  * Growth of AWS and cloud computing trends in Vietnam, plus the importance of cultivating logical thinking and adaptability rather than focusing only on a single tool.
+  * Real-world enterprise **AI Assistant** applications presented by CMC Global (request handling, diagnostic data gathering, model selection, workflow automation, and access control).
+  * Product-oriented engineering mindset: starting from real user/business needs and designing safety guardrails for AI systems.
+* **Check-in Photo Proof:**
+
+![Event 1 Check-in Photo - Buildrathon Kickoff with CMC Global](/images/4-EventParticipated/event1-checkin.png)
+
+* **Lessons Learned & Personal Contribution:** Recognized the need to balance technical fundamentals with real-world constraints (reliability, security, operational cost) and solve problems starting from actual user needs. Actively took structured notes during the event and compiled a study summary for my internship preparation. *(Read full report: [Event 1 Details](4.1-event1/))*
 
 ---
 
-#### [Event 3: First Cloud AI Journey – Community Day (FCAJ Community Day)](4.3-event3/)
-&emsp; **Date & Time:** Saturday, October 31, 2026, from 08:30 to 12:30  
-&emsp; **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City  
-&emsp; **Role:** Attendee  
-&emsp; **Highlights:** AWS learning roadmap & student benefits, Software Factory with Agentic AI, Serverless Web Game internship lessons, AWS Lambda Web Function/Adapter, Asynchronous architectures with Amazon SQS, and Open Source contribution.
+### [Event 2: AWS Cloud & AI Day Hanoi – Watch Party](4.2-event2/)
+
+* **Event Name:** AWS Cloud & AI Day Hanoi – Watch Party
+* **Date & Time:** Tuesday, September 29, 2026, from 09:00 to 17:00
+* **Location:** 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+* **Role:** Attendee
+* **Key Content Learned:**
+  * Cloud & AI adoption in modern enterprises (Opening Keynote) and applying **Agentic AI** across the Software Development Lifecycle (SDLC, Testing & QA, Deployment).
+  * **AI-Driven Development Lifecycle (AI-DLC)**, **Spec-driven Development**, **Kiro**, and **Property-based Testing**.
+  * Proactive application security with **AWS Security Agent** (Threat Modeling, Full Repository Code Review), avoiding AI anti-patterns (hallucination, Token Creep, Model Drift, Uncached Calls), connecting AI coding tools via **MCP Servers & Knowledge Servers**, and AI-driven Root Cause Analysis.
+* **Check-in Photo Proof:**
+
+![Event 2 Check-in Photo - AWS Cloud & AI Day Hanoi Watch Party](/images/4-EventParticipated/event2-checkin.png)
+
+* **Lessons Learned & Personal Contribution:** Understood that AI boosts productivity across the entire SDLC only when paired with clear specifications, rigorous testing, and human review. Actively documented technical terms throughout the full-day Watch Party and organized a follow-up study list covering AWS Cloud, AI-DLC, Kiro, and MCP Servers. *(Read full report: [Event 2 Details](4.2-event2/))*
 
 ---
 
-#### [Event 4: Event on November 24, 2026 *(To be updated)*](4.4-event4/)
-&emsp; **Date & Time:** Tuesday, November 24, 2026  
-&emsp; **Role:** Attendee  
-&emsp; **Status:** Detailed summary and check-in photos will be added shortly.
+### [Event 3: First Cloud AI Journey – Community Day (FCAJ Community Day)](4.3-event3/)
+
+* **Event Name:** First Cloud AI Journey: Community Day (FCAJ Community Day)
+* **Date & Time:** Saturday, October 31, 2026, from 08:30 to 12:30
+* **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City
+* **Role:** Attendee
+* **Key Content Learned:**
+  * Beginner AWS roadmap & student benefits (**AWS Study Group**, **AWS Skill Builder**, **AWS Builder Center**, and **Student Verification** for the $449/year Skill Builder Subscription).
+  * Building a **Software Factory with Agentic AI** (Control Folder, E2E testing, CI/CD compute optimization).
+  * Real-world Serverless Web Game internship lessons (fixing Lambda–SQS polling with EventBridge WatchDog, Least Privilege IAM per function, Parameter Store/Secrets Manager, AWS CDK/CloudFormation).
+  * **AWS Lambda Web Function / Adapter** (container support, multi-concurrency, CloudFront OAC, CPU-time billing), asynchronous decoupling with **Amazon SQS** (Standard vs. FIFO, Visibility Timeout, Long Polling, DLQ), and Open Source contribution habits.
+* **Check-in Photo Proof:**
+
+![Event 3 Check-in Photo - First Cloud AI Journey Community Day](/images/4-EventParticipated/event3-checkin.png)
+
+* **Lessons Learned & Personal Contribution:** Learned to pair hands-on AWS practice with strict cost control, Least Privilege security, and resource clean-up. After the event, I summarized my notes, helped classmates complete Student Verification on AWS Builder Center, and shared warnings about common Lambda/SQS mistakes. *(Read full report: [Event 3 Details](4.3-event3/))*
+
+---
+
+### [Event 4: Additional Event on November 24, 2026 *(Bonus – Updating)*](4.4-event4/)
+
+* **Event Name:** *To be updated*
+* **Date & Time:** Tuesday, November 24, 2026
+* **Location:** *To be updated*
+* **Role:** Attendee
+* **Key Content Learned:** *Detailed notes are being finalized.*
+* **Check-in Photo Proof:**
+
+![Event 4 Check-in Photo - November 24, 2026](/images/4-EventParticipated/event4-checkin.png)
+
+* **Lessons Learned & Personal Contribution:** *To be updated after completing the full event summary.* *(See [Event 4 Details](4.4-event4/))*
