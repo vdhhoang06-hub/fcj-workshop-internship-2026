@@ -54,7 +54,7 @@ Theo nội dung chương trình, phiên này đề cập đến việc sử dụ
 ### 7. Bài học rút ra và đóng góp cá nhân
 
 #### Bài học rút ra
-* Em được tiếp cận bức tranh tổng thể về xu hướng ứng dụng AI trong toàn bộ vòng đời phát triển phần mềm — từ đặc tả, viết mã, kiểm thử đến bảo mật và phân tích sự cố — và hiểu rằng AI chỉ thực sự hiệu quả khi đi cùng quy trình kiểm tra, đánh giá và kiểm soát chặt chẽ.
+* Em được tiếp cận tổng thể về xu hướng ứng dụng AI trong toàn bộ vòng đời phát triển phần mềm - từ đặc tả, viết mã, kiểm thử đến bảo mật và phân tích sự cố — và hiểu rằng AI chỉ thực sự hiệu quả khi đi cùng quy trình kiểm tra, đánh giá và kiểm soát chặt chẽ.
 
 #### Đóng góp cá nhân
 * Trong suốt cả ngày tham dự sự kiện, em chủ động ghi chép cẩn thận các thuật ngữ, công cụ và nội dung trọng tâm, phân tách rõ phần đã nắm chắc và các khái niệm cần tự tra cứu thêm.

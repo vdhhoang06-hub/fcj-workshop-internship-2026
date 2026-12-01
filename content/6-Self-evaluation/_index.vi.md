@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong suốt quá trình thực tập ở vị trí **FCJ Cloud Intern** tại **Công ty TNHH Amazon Web Services Việt Nam** (từ **01/10/2026** đến **31/12/2026**), em đã có cơ hội quý báu để kết nối kiến thức chuyên ngành **Kỹ thuật Dữ liệu (Data Engineering)** tại Trường Đại học Công nghệ Kỹ thuật TP.HCM (HCMUTE) với môi trường làm việc chuyên nghiệp và hệ sinh thái điện toán đám mây AWS.
+Trong suốt quá trình thực tập ở vị trí **FCJ Cloud Intern** tại **Công ty TNHH Amazon Web Services Việt Nam** (từ **01/10/2026** đến **31/12/2026**), em đã có cơ hội quý báu để kết nối kiến thức chuyên ngành **Kỹ thuật Dữ liệu (Data Engineering)** tại Trường Đại học Công nghệ Kỹ thuật TP.HCM (HCM-UTE) với môi trường làm việc chuyên nghiệp và hệ sinh thái điện toán đám mây AWS.
 
 Tính đến hết tuần thứ 8, em đã xây dựng được nền tảng vững chắc về các dịch vụ AWS cốt lõi (IAM, EC2, VPC, S3, RDS, DynamoDB, AWS Budgets và AWS CLI), hoàn thành 02 khóa học trên AWS Skill Builder (**AWS Cloud Practitioner Essentials** và **Data Engineering on AWS - Foundations**), chủ động xây dựng hồ sơ cùng badges trên **AWS Builder Center** và tham dự đầy đủ các sự kiện công nghệ gồm **Buildrathon Kickoff cùng CMC Global**, **AWS Cloud & AI Day Hanoi – Watch Party**, **FCAJ Community Day** và **Sự kiện 4 (24/11)**. Hiện tại, em đang tiếp tục phối hợp cùng các bạn trong nhóm để hoàn thiện phần Proposal, Blogs và Workshop trong giai đoạn cuối của kỳ thực tập.
 
@@ -29,11 +29,11 @@ Tính đến hết tuần thứ 8, em đã xây dựng được nền tảng v�
 ### Điểm mạnh của bản thân
 
 * **Kỷ luật tự học ổn định:** Duy trì đều đặn lộ trình học trên AWS Skill Builder và hoàn thành hai khóa học trọng tâm (*AWS Cloud Practitioner Essentials* và *Data Engineering on AWS - Foundations*).
-* **Tác phong nghiêm túc, hòa đồng:** Tuân thủ tốt nội quy của đơn vị thực tập, lắng nghe tiếp thu góp ý từ các anh chị và duy trì mối quan hệ hòa thuận với các bạn thực tập sinh.
+* **Tác phong nghiêm túc, hòa đồng:** Tuân thủ tốt nội quy của đơn vị thực tập, lắng nghe tiếp thu góp ý từ các anh chị và duy trì mối quan hệ hòa thuận với các bạn.
 * **Ghi chép trung thực, có hệ thống:** Tổng hợp đầy đủ kiến thức từ quá trình tự học và các sự kiện công nghệ, phân biệt rõ nội dung đã nắm chắc với các chủ đề cần tìm hiểu thêm.
 
 ### Điểm cần cải thiện và kế hoạch rèn luyện
 
 * **Tăng cường thực hành triển khai thực tế và IaC:** Áp dụng kiến thức đã học vào xây dựng pipeline dữ liệu và kiến trúc thực tế bằng **AWS CDK / CloudFormation**, **AWS Glue**, **Amazon SQS** và **AWS Lambda**, kết hợp tuân thủ nguyên tắc đặc quyền tối thiểu (Least Privilege) và dọn dẹp tài nguyên sạch sẽ.
 * **Nâng cao kỹ năng phân tích và xử lý sự cố:** Thực hành giám sát hệ thống, đọc log và cấu hình cảnh báo qua **Amazon CloudWatch** trong quá trình dựng và kiểm thử Workshop cùng nhóm.
-* **Cải thiện kỹ năng trình bày kỹ thuật:** Rèn luyện khả năng trình bày ý tưởng kiến trúc, giải thích các lựa chọn kỹ thuật và dự toán chi phí tự tin hơn trong các buổi trao đổi với nhóm và các anh chị Mentor.
+* **Cải thiện kỹ năng trình bày kỹ thuật:** Rèn luyện khả năng trình bày ý tưởng kiến trúc, giải thích các lựa chọn kỹ thuật và dự toán chi phí tự tin hơn trong các buổi trao đổi với nhóm và các anh chị.

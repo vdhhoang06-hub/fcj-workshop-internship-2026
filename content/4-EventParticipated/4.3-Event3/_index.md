@@ -15,10 +15,10 @@ pre: " <b> 4.3. </b> "
 Saturday, October 31, 2026, from 08:30 to 12:30.
 
 ### 3. Location
-Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City.
+26th Floor, Bitexco Financial Tower, District 1, Ho Chi Minh City.
 
 ### 4. Role
-**Attendee** — I attended FCAJ Community Day as a student participant to learn a structured AWS roadmap for beginners, explore real-world enterprise adoption of Agentic AI in software engineering, and absorb practical lessons on Serverless architectures, asynchronous systems, and open-source software contribution. Through talks from industry engineers and former FCAJ interns, I aimed to sharpen my technical mindset, cost optimization habits, and self-learning approach.
+**Attendee** - I attended FCAJ Community Day as a student participant to learn a structured AWS roadmap for beginners, explore real-world enterprise adoption of Agentic AI in software engineering, and absorb practical lessons on Serverless architectures, asynchronous systems, and open-source software contribution. Through talks from industry engineers and former FCAJ interns, I aimed to sharpen my technical mindset, cost optimization habits, and self-learning approach.
 
 ### 5. Key Content Learned
 
@@ -74,7 +74,7 @@ Presented by **Mr. Hung Tran** (Cloud Native Engineer at NAB, Top 25 AWS CDK Con
 ### 7. Lessons Learned & Personal Contribution
 
 #### 7.1. Key Personal Lessons
-* **Proactively utilizing student learning resources:** AWS and the community offer high-value student programs (AWS Skill Builder Subscription, Cloud Quest, AWS Builder Center). Completing verification early accelerates both technical depth and certification preparation.
+* **Proactively utilizing student learning resources:** AWS and the community offer valuable student programs (AWS Skill Builder Subscription, Cloud Quest, AWS Builder Center). Completing verification early accelerates both technical depth and certification preparation.
 * **Pairing hands-on engineering with cost and security governance:** Hearing real internship mistakes (excessive SQS polling requests, overly broad IAM roles) reinforced that mastering cloud engineering means designing cost-effective, Least-Privilege architectures and cleaning up resources diligently.
 * **Adapting to the Agentic AI era with discipline:** AI Agents are reshaping software engineering; instead of fearing change, I should learn to work alongside AI effectively while building steady technical discipline and starting small in open-source communities.
 
@@ -84,4 +84,4 @@ Presented by **Mr. Hung Tran** (Cloud Native Engineer at NAB, Top 25 AWS CDK Con
 * **Concrete next steps:** Apply IaC (**AWS CDK**) and asynchronous decoupling (**Amazon SQS / EventBridge**) in upcoming coursework/projects, and begin contributing to open-source repositories via `good first issue` tasks.
 
 ### 8. Conclusion
-**First Cloud AI Journey: Community Day** offered a comprehensive, deeply practical view of the AWS ecosystem—from beginner intern lessons to enterprise-scale engineering practices. The event strengthened both my technical knowledge and my motivation to grow into a disciplined, well-rounded cloud and data engineer.
+**First Cloud AI Journey: Community Day** offered a comprehensive, deeply practical view of the AWS ecosystem - from practical lessons to enterprise-scale system architectures. The event strengthened both my technical knowledge and my motivation to grow into a disciplined, well-rounded cloud and data engineer.

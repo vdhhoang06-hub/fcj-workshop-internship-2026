@@ -15,10 +15,10 @@ pre: " <b> 4.1. </b> "
 Thứ Bảy, ngày 26/09/2026, từ 09:00 đến 12:00.
 
 ### 3. Địa điểm
-Tòa nhà Bitexco Financial Tower, số 2 đường Hải Triều, TP. Hồ Chí Minh.
+Tòa nhà Bitexco Financial Tower, tầng 26, TP. Hồ Chí Minh.
 
 ### 4. Vai trò tham gia
-**Người tham dự** — Em tham gia sự kiện với vai trò người tham dự, nhằm tìm hiểu và học hỏi thêm kiến thức về điện toán đám mây AWS, trí tuệ nhân tạo (AI) và các ứng dụng công nghệ trong doanh nghiệp. Thông qua những chia sẻ của các anh chị diễn giả, em có cơ hội tiếp cận với kinh nghiệm thực tế từ các chuyên gia trong ngành, đồng thời hiểu rõ hơn về xu hướng phát triển công nghệ và những kỹ năng cần thiết đối với sinh viên trong quá trình học tập, thực tập và định hướng nghề nghiệp.
+**Người tham dự** - Em tham gia sự kiện với vai trò người tham dự, nhằm tìm hiểu và học hỏi thêm kiến thức về điện toán đám mây AWS, trí tuệ nhân tạo (AI) và các ứng dụng công nghệ trong doanh nghiệp. Thông qua những chia sẻ của các anh chị diễn giả, em có cơ hội tiếp cận với kinh nghiệm thực tế từ các chuyên gia trong ngành, đồng thời hiểu rõ hơn về xu hướng phát triển công nghệ và những kỹ năng cần thiết đối với sinh viên trong quá trình học tập, thực tập và định hướng nghề nghiệp.
 
 ### 5. Nội dung chính tiếp thu
 
@@ -51,7 +51,7 @@ Qua các ví dụ thực tế được trình bày tại sự kiện, em hiểu 
 #### Đóng góp cá nhân và kế hoạch tiếp theo
 * Em đã nghiêm túc lắng nghe, ghi nhận các nội dung trọng tâm và lưu lại phần tài liệu trình bày để ôn tập lại sau chương trình.
 * Sau sự kiện, em tổng hợp toàn bộ kiến thức tiếp thu được nhằm củng cố hiểu biết về AWS, AI Assistant và cách ứng dụng AI vào quy trình làm việc doanh nghiệp.
-* Trong thời gian tới, em sẽ tiếp tục tìm hiểu sâu hơn các dịch vụ AWS, củng cố nền tảng Cloud – AI và tăng cường thực hành qua các bài tập, dự án nhỏ.
+* Trong thời gian tới, em sẽ tiếp tục tìm hiểu sâu hơn các dịch vụ AWS, củng cố nền tảng Cloud - AI và tăng cường thực hành qua các bài tập, dự án nhỏ.
 
 ### 8. Kết luận
 Sự kiện **BUILDRATHON KICKOFF: CODE THE FUTURE WITH CMC GLOBAL** đã giúp em có thêm cơ hội tìm hiểu về xu hướng phát triển của điện toán đám mây và ứng dụng trí tuệ nhân tạo trong doanh nghiệp. Những chia sẻ thực tế từ các anh chị diễn giả giúp em hiểu rõ hơn về yêu cầu của ngành công nghệ, tầm quan trọng của tư duy giải quyết vấn đề và khả năng thích nghi, tạo cơ sở hữu ích cho kỳ thực tập AWS và định hướng nghề nghiệp tương lai.

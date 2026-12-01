@@ -6,34 +6,34 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-Participating in the **First Cloud AI Journey (FCAJ)** internship program has been one of the most rewarding experiences of my university journey. Below are my genuine reflections, satisfaction assessment, and constructive feedback after my time learning and growing alongside the FCAJ mentors, admins, and fellow interns.
+Participating in the **First Cloud AI Journey (FCAJ)** internship program has been a meaningful experience during my university internship. Below are my reflections, evaluation, and a few small suggestions for the program team.
 
 ### 1. Impressions of the FCAJ Internship Program
 
-* **Deep expertise and dedicated mentorship:** What impressed me most is the depth of AWS knowledge among the mentors and seniors. Whenever I encountered questions or needed clarification—whether about AWS concepts, learning roadmaps, or report guidelines—the seniors were always approachable, enthusiastic, and dedicated in guiding me step by step so I could truly understand the root concepts.
-* **Professional workplace standards:** I greatly appreciate the professional conduct of the FCAJ mentors and coordinators. Whenever interns got noisy or slipped on workplace regulations, the seniors reminded everyone promptly, clearly, and fairly. This helped maintain a disciplined, focused workspace and taught me the etiquette expected in a real enterprise environment.
-* **Harmonious and supportive community:** Everyone in the program—both mentors and fellow interns—interacted with mutual respect and warmth. Throughout my time here, the atmosphere was always harmonious with no conflicts or friction, which made coming to study and collaborate genuinely enjoyable.
-* **Strong relevance to my major and career path:** As a Data Engineering student, getting structured exposure to AWS fundamentals, AWS Skill Builder courses (*AWS Cloud Practitioner Essentials* and *Data Engineering on AWS - Foundations*), and community events (such as Buildrathon Kickoff, AWS Cloud & AI Day Watch Party, and FCAJ Community Day) gave me practical industry perspectives that classroom theory alone could not provide.
+* **Deep expertise and dedicated support:** What impressed me most is the deep AWS knowledge of the FCAJ Admins and team members. Whenever I had questions about AWS services, learning roadmaps, or report guidelines, the seniors were always enthusiastic, approachable, and dedicated in guiding me step by step so I could understand the root concepts rather than just following instructions mechanically.
+* **Professional workplace standards:** I really like the serious, professional conduct of the seniors. Whenever the workspace got noisy or someone slipped on workplace regulations, the seniors reminded everyone promptly, clearly, and politely. This kept the learning space focused and helped me build the discipline expected in a real enterprise environment.
+* **Harmonious and supportive community:** The atmosphere between the seniors and fellow interns was always friendly, open, and respectful. Throughout the internship, everyone got along well and supported each other without conflicts, making me always feel comfortable whenever I come to the office.
+* **Strong relevance to my major and career path:** As a Data Engineering student, getting structured exposure to AWS fundamentals, AWS Skill Builder courses (*AWS Cloud Practitioner Essentials* and *Data Engineering on AWS - Foundations*), and community events (such as Buildrathon Kickoff, AWS Cloud & AI Day Watch Party, and FCAJ Community Day) gave me practical industry perspectives that classroom theory alone could not cover.
 
 ### 2. Level of Satisfaction
 
-Overall, I am **very satisfied** with the First Cloud AI Journey internship program. The combination of clear self-study resources (AWS Study Group, AWS Skill Builder, AWS Builder Center), hands-on community events, structured weekly reporting discipline, and attentive support from the seniors created an ideal environment for a student taking their first serious steps into cloud computing.
+I am **very satisfied** with the First Cloud AI Journey internship program. The combination of learning resources (AWS Study Group, AWS Skill Builder, AWS Builder Center), community events, worklog habits, and support from the seniors created a well-rounded environment for students taking their first steps into cloud computing.
 
 ### 3. Areas for Improvement & Suggestions
 
-Although my experience has been overwhelmingly positive, I would like to share a few small, constructive suggestions that might help future cohorts even more:
+Alongside many positive points, I would like to share a few small suggestions to help the program improve further for future interns:
 
-* **Domain-focused sharing sessions (e.g., Data Engineering on AWS):** Because interns come from diverse majors (Software Engineering, Data Engineering, AI, Networking, etc.), adding occasional short sharing sessions or Q&A clinics tailored to specialized tracks—such as Data Engineering pipelines or Serverless/AI patterns—would help students connect core AWS services to their specific career tracks even faster.
-* **Earlier milestone check-ins for group Proposals and Workshops:** Hosting a brief mid-program alignment or brainstorming review for group topics could help teams settle on practical, cost-safe Workshop architectures earlier and leave extra buffer time for testing and documentation.
+* **Domain-focused sharing sessions (e.g., Data Engineering on AWS):** Because interns come from diverse majors (Software Engineering, Data Engineering, AI, Networking, etc.), adding occasional short sharing sessions or Q&A clinics tailored to specialized tracks (such as *Data Engineering on AWS* or *Serverless / AI applications*) would help students connect core AWS services to their specific career paths even faster.
+* **Earlier milestone check-ins for group Proposals and Workshops:** Hosting a brief mid-program alignment review for group topics could help teams settle on practical, cost-safe Workshop architectures earlier and leave extra buffer time for testing and documentation.
 
 ### 4. Would I Recommend This Program to Friends? Why?
 
-**Yes, I would wholeheartedly recommend the First Cloud AI Journey program to my friends and junior students.** Here is why:
+I would gladly recommend the **First Cloud AI Journey** internship program to my friends and younger students because:
 
-1. **Real-world AWS guidance from experienced mentors:** Few student internships offer direct mentorship from seniors with such deep practical AWS knowledge and genuine willingness to teach.
-2. **Structured self-learning habits:** The program does not spoon-feed answers; instead, it builds lasting habits around reading official documentation, managing cloud budgets responsibly, keeping daily worklogs, and learning from community events.
-3. **Professional yet welcoming culture:** Students experience genuine corporate discipline alongside a friendly, conflict-free community where everyone encourages one another to grow.
+1. **Learning directly from knowledgeable and dedicated seniors:** Few student internships have seniors with such deep AWS knowledge who are always ready to answer questions like at FCAJ.
+2. **Building self-learning habits and practical work thinking:** The program helps students form habits around reading documentation, managing cloud costs responsibly, keeping structured worklogs, and staying updated on technology trends through community events.
+3. **Professional yet welcoming culture:** Students experience genuine corporate discipline alongside a friendly, respectful community where everyone grows together.
 
 ### 5. Closing Thanks
 
-I would like to express my sincere gratitude to the mentors, admins, and seniors of **First Cloud AI Journey** and **Amazon Web Services Vietnam Co., Ltd.** for creating such a thoughtful, disciplined, and inspiring learning environment. Thank you for every explanation, reminder, and piece of advice throughout my internship—they will stay with me long after this program concludes.
+I would like to express my sincere gratitude to the Admins of **First Cloud AI Journey** and **Amazon Web Services Vietnam Co., Ltd.** for creating a great learning environment, always guiding and reminding me with dedication so I could grow day by day. The knowledge and professional habits I gained here will stay with me as valuable assets for my future career.

@@ -18,7 +18,7 @@ Tuesday, September 29, 2026, from 09:00 to 17:00.
 26th Floor, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.
 
 ### 4. Role
-**Attendee** — I joined the Watch Party as a student participant, following full-day sessions on AWS Cloud, Artificial Intelligence (AI), modern software development lifecycles, and developer productivity tools. Throughout the program, I carefully documented key concepts, terminology, and architectures to support my ongoing learning and career direction.
+**Attendee** - I joined the Watch Party as a student participant, following full-day sessions on AWS Cloud, Artificial Intelligence (AI), modern software development lifecycles, and developer productivity tools. Throughout the program, I carefully documented key concepts, terminology, and architectures to support my ongoing learning and career direction.
 
 ### 5. Key Content Learned
 
@@ -50,7 +50,7 @@ Based on the event agenda, this session addressed using AI to accelerate inciden
 ### 7. Lessons Learned & Personal Contribution
 
 #### Lessons Learned
-* AI is transforming the entire software engineering lifecycle—from specification and coding to testing, proactive security, and incident analysis—but always requires sound validation, governance, and human oversight.
+* AI is transforming the entire software engineering lifecycle - from specification and coding to testing, proactive security, and incident analysis - and always requires sound validation, governance, and human oversight.
 * Clear specifications (Spec-driven Development), systematic testing (including Property-based Testing), and shift-left security are more important than ever in an AI-assisted engineering workflow.
 
 #### Personal Contribution

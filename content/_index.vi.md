@@ -15,7 +15,7 @@ chapter: false
 
 &emsp; **Email:** vdh.hoang06@gmail.com
 
-&emsp; **Trường:** Trường Đại học Công nghệ Kỹ thuật TP.HCM (HCMUTE)
+&emsp; **Trường:** Trường Đại học Công nghệ Kỹ thuật TP.HCM (HCM-UTE)
 
 &emsp; **Chuyên ngành:** Kỹ thuật Dữ liệu (Data Engineering)
 

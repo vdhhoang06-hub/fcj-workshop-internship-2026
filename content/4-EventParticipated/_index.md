@@ -14,7 +14,7 @@ During my internship with **First Cloud AI Journey (FCAJ)**, I actively particip
 
 * **Event Name:** BUILDRATHON KICKOFF: CODE THE FUTURE WITH CMC GLOBAL
 * **Date & Time:** Saturday, September 26, 2026, from 09:00 to 12:00
-* **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City
+* **Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City
 * **Role:** Attendee
 * **Key Content Learned:**
   * Growth of AWS and cloud computing trends in Vietnam, plus the importance of cultivating logical thinking and adaptability rather than focusing only on a single tool.
@@ -50,7 +50,7 @@ During my internship with **First Cloud AI Journey (FCAJ)**, I actively particip
 
 * **Event Name:** First Cloud AI Journey: Community Day (FCAJ Community Day)
 * **Date & Time:** Saturday, October 31, 2026, from 08:30 to 12:30
-* **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City
+* **Location:** 26th Floor, Bitexco Financial Tower, District 1, Ho Chi Minh City
 * **Role:** Attendee
 * **Key Content Learned:**
   * Beginner AWS roadmap & student benefits (**AWS Study Group**, **AWS Skill Builder**, **AWS Builder Center**, and **Student Verification** for the $449/year Skill Builder Subscription).

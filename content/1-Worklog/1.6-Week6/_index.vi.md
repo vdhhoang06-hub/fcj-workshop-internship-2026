@@ -17,7 +17,7 @@ pre: " <b> 1.6. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
 | Thứ 2 – Thứ 3 | - Học chương Tính phí & Hỗ trợ (AWS Pricing Calculator, Free Tier, Consolidated Billing, các gói AWS Support) và chương Chuyển đổi & Đổi mới (AWS CAF, chiến lược Migration, tổng quan AI/ML trên AWS) | 09/11/2026 | 10/11/2026 | [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
-| Thứ 4 – Thứ 5 | - Học chương Hành trình Đám mây và 6 trụ cột của **AWS Well-Architected Framework** (Vận hành xuất sắc, Bảo mật, Độ tin cậy, Hiệu năng, Tối ưu chi phí, Bền vững) | 11/11/2026 | 12/11/2026 | [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) |
+| Thứ 4 – Thứ 5 | - Học chương Hành trình Đám mây và 6 trụ cột của **AWS Well-Architected Framework** (Vận hành, Bảo mật, Độ tin cậy, Hiệu năng, Tối ưu chi phí, Bền vững) | 11/11/2026 | 12/11/2026 | [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) |
 | Thứ 6 | - Hệ thống hóa toàn bộ ghi chú các chương của khóa **AWS Cloud Practitioner Essentials** để chuẩn bị làm bài kiểm tra tổng kết | 13/11/2026 | 13/11/2026 | [AWS Skill Builder](https://skillbuilder.aws/) |
 
 ### Kết quả đạt được tuần 6

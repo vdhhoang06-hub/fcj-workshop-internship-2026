@@ -15,22 +15,22 @@ pre: " <b> 4.1. </b> "
 Saturday, September 26, 2026, from 09:00 to 12:00.
 
 ### 3. Location
-Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City.
+26th Floor, Bitexco Financial Tower, Ho Chi Minh City.
 
 ### 4. Role
-**Attendee** — I attended the event as a student participant with the goal of deepening my understanding of AWS cloud computing, Artificial Intelligence (AI), and enterprise technology applications. Through sharing sessions from industry experts, I gained practical insights into current technology trends as well as the core competencies students need for academic study, internships, and career development.
+**Attendee** - I attended the event as a student participant with the goal of deepening my understanding of AWS cloud computing, Artificial Intelligence (AI), and enterprise technology applications. Through sharing sessions from industry experts, I gained practical insights into current technology trends as well as the core competencies students need for academic study, internships, and career development.
 
 ### 5. Key Content Learned
 
 #### 5.1. Overview of Cloud Computing and Technology Trends
 Through Mr. Hung's presentation, I gained a clearer picture of AWS's growth in Vietnam, the rapid expansion of the cloud computing market, and the central role of Cloud in modern engineering environments.
 
-One insight that stood out to me was the speaker's perspective on learning in the tech industry: because it is almost impossible to predict exactly which specific tool or framework will dominate in the future, students should not only learn specific tools—we must cultivate logical thinking, strong self-learning habits, and adaptability to continuous technological change.
+One insight that stood out to me was the speaker's perspective on learning in the tech industry: because it is almost impossible to predict exactly which specific tool or framework will dominate in the future, students should not only learn specific tools, but also cultivate logical thinking, strong self-learning habits, and adaptability to continuous technological change.
 
 #### 5.2. Applying AI Assistants in Enterprise Workflows
 From CMC Global's showcase, I learned how AI Assistants are deployed to support real-world enterprise operations. According to the presentation and demonstration, an enterprise AI Assistant can receive incoming requests, identify scenarios requiring responses, gather additional diagnostic data when troubleshooting technical incidents, and propose actionable resolutions for engineering teams.
 
-Additionally, I learned key engineering considerations when building enterprise AI solutions: scoping the AI's boundaries, selecting models suited to the workload, automating workflows, and enforcing strict access control. This helped me realize that building a production AI application goes far beyond calling an LLM—it requires careful attention to system architecture, cost efficiency, security, and alignment with real operational processes.
+Additionally, I learned key engineering considerations when building enterprise AI solutions: scoping the AI's boundaries, selecting models suited to the workload, automating workflows, and enforcing strict access control. This helped me realize that building a production AI application goes far beyond calling an LLM; it requires careful attention to system architecture, cost efficiency, security, and alignment with real operational processes.
 
 #### 5.3. Product-Oriented Technology Mindset
 Through practical case studies shared at the event, I understood that any technology product must start from real user and business needs. Product development requires clearly defining objectives, functional scope, and the concrete problem to solve, rather than chasing new technology for its own sake.
@@ -46,7 +46,7 @@ For AI-powered applications in particular, guardrails and control mechanisms are
 #### Lessons Learned
 * **Proactive, foundation-first learning:** Technology evolves continuously, so alongside learning specific tools, I need to strengthen my technical fundamentals, problem-solving mindset, and independent research skills.
 * **Bridging theory with real-world constraints:** From CMC Global's AI Assistant presentation, I learned that production-grade enterprise systems must balance functionality, reliability, security, and operational cost.
-* **Need-first problem solving:** Approaching problems by first understanding actual requirements—and only then choosing appropriate technologies—ensures that engineering work delivers genuine practical value.
+* **Need-first problem solving:** Approaching problems by first understanding actual requirements, and only then choosing appropriate technologies, ensures that engineering work delivers genuine practical value.
 
 #### Personal Contribution & Next Steps
 * I actively listened throughout the program, took structured notes on key concepts, and documented presentation takeaways for post-event review.

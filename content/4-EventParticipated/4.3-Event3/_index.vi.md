@@ -15,10 +15,10 @@ pre: " <b> 4.3. </b> "
 Thứ Bảy, ngày 31/10/2026, từ 08:30 đến 12:30.
 
 ### 3. Địa điểm
-Tòa nhà Bitexco Financial Tower, số 2 đường Hải Triều, Bến Nghé, Quận 1, TP. Hồ Chí Minh.
+Tòa nhà Bitexco Financial Tower, tầng 26, Quận 1, TP. Hồ Chí Minh.
 
 ### 4. Vai trò tham gia
-**Người tham dự** — Em tham gia sự kiện với vai trò người tham dự, với mục tiêu học hỏi lộ trình tiếp cận điện toán đám mây AWS, tìm hiểu thực tế ứng dụng Agentic AI trong quy trình phát triển phần mềm doanh nghiệp, cũng như tiếp thu các bài học kinh nghiệm về kiến trúc Serverless, xử lý bất đồng bộ và văn hóa đóng góp mã nguồn mở. Thông qua các phiên chia sẻ từ chuyên gia doanh nghiệp và các anh chị cựu thực tập sinh, em mong muốn củng cố tư duy kỹ thuật, học hỏi cách tối ưu chi phí và định hình phương pháp tự học hiệu quả cho bản thân.
+**Người tham dự** - Em tham gia sự kiện với vai trò người tham dự, với mục tiêu học hỏi lộ trình tiếp cận điện toán đám mây AWS, tìm hiểu thực tế ứng dụng Agentic AI trong quy trình phát triển phần mềm doanh nghiệp, cũng như tiếp thu các bài học kinh nghiệm về kiến trúc Serverless, xử lý bất đồng bộ và văn hóa đóng góp mã nguồn mở. Thông qua các phiên chia sẻ từ chuyên gia doanh nghiệp và các anh chị cựu thực tập sinh, em mong muốn củng cố tư duy kỹ thuật, học hỏi cách tối ưu chi phí và định hình phương pháp tự học hiệu quả cho bản thân.
 
 ### 5. Nội dung chính tiếp thu
 
@@ -74,7 +74,7 @@ Phiên chia sẻ truyền cảm hứng của anh **Hưng Trần** (Cloud Native 
 ### 7. Bài học rút ra và đóng góp cá nhân
 
 #### 7.1. Bài học rút ra cho bản thân
-* **Chủ động tận dụng tài nguyên học tập:** AWS và cộng đồng cung cấp nhiều chương trình hỗ trợ rất giá trị cho sinh viên (AWS Skill Builder Subscription, Cloud Quest, AWS Builder Center). Em cần chủ động hoàn tất xác thực quyền lợi để nâng cao kiến thức nền tảng và tích lũy chứng chỉ chuyên môn.
+* **Chủ động tận dụng tài nguyên học tập:** AWS và cộng đồng cung cấp nhiều chương trình hỗ trợ giá trị cho sinh viên (AWS Skill Builder Subscription, Cloud Quest, AWS Builder Center). Em cần chủ động hoàn tất xác thực quyền lợi để nâng cao kiến thức nền tảng và tích lũy chứng chỉ chuyên môn.
 * **Thực hành gắn liền với quản trị chi phí và bảo mật:** Qua những bài học thực tế từ các anh chị thực tập sinh đi trước (lỗi SQS Polling phát sinh gần 1 triệu requests, lỗi gộp chung IAM Role), em nhận thức sâu sắc rằng làm chủ Cloud không chỉ là làm hệ thống chạy được mà còn phải tối ưu kiến trúc, tuân thủ nguyên tắc **Least Privilege** và kiểm soát tài nguyên cẩn thận.
 * **Thích ứng với kỷ nguyên Agentic AI và rèn luyện tính kiên trì:** AI Agent đang thay đổi mạnh mẽ cách phát triển phần mềm. Thay vì lo ngại, em cần học cách kết hợp AI hiệu quả vào giải quyết bài toán, đồng thời rèn luyện tính kỷ luật và sẵn sàng đóng góp cho cộng đồng từ những việc nhỏ nhất.
 
@@ -84,4 +84,4 @@ Phiên chia sẻ truyền cảm hứng của anh **Hưng Trần** (Cloud Native 
 * **Kế hoạch hành động:** Em dự kiến vận dụng kiến thức về hạ tầng dạng mã (**AWS CDK**) và xử lý bất đồng bộ (**Amazon SQS / EventBridge**) vào các dự án sắp tới, đồng thời thử sức với các issue nhỏ (`good first issue`) trên kho mã nguồn mở.
 
 ### 8. Kết luận
-Sự kiện **First Cloud AI Journey: Community Day** đã mang đến cho em bức tranh toàn diện và rất thực tế về hệ sinh thái AWS — từ những bài học đầu đời của thực tập sinh đến kiến trúc hệ thống quy mô doanh nghiệp. Đây không chỉ là dịp để em nâng cao kiến thức chuyên môn mà còn tiếp thêm động lực giúp em kiên định hơn trên con đường trở thành kỹ sư dữ liệu và điện toán đám mây chuyên nghiệp.
+Sự kiện **First Cloud AI Journey: Community Day** đã mang đến cho em bức tranh toàn diện và rất thực tế về hệ sinh thái AWS — từ những bài học đến kiến trúc hệ thống quy mô doanh nghiệp. Đây không chỉ là dịp để em nâng cao kiến thức chuyên môn mà còn tiếp thêm động lực giúp em kiên định hơn trên con đường trở thành kỹ sư dữ liệu và điện toán đám mây chuyên nghiệp.

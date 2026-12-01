@@ -15,7 +15,7 @@ chapter: false
 
 &emsp; **Email:** vdh.hoang06@gmail.com
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Engineering (HCMUTE)
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering (HCM-UTE)
 
 &emsp; **Major:** Data Engineering
 

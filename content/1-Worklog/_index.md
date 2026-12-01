@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This section documents my 12-week internship journey as an **FCJ Cloud Intern** at **Amazon Web Services Vietnam Co., Ltd.** (from **October 1, 2026** to **December 31, 2026**). As a Data Engineering student from Ho Chi Minh City University of Technology and Engineering (HCMUTE), I structured my weekly log to track my onboarding, AWS hands-on foundational labs, AWS Skill Builder courses, technical community events, and upcoming team project milestones.
+This section documents my 12-week internship journey as an **FCJ Cloud Intern** at **Amazon Web Services Vietnam Co., Ltd.** (from **October 1, 2026** to **December 31, 2026**). As a Data Engineering student from Ho Chi Minh City University of Technology and Engineering (HCM-UTE), I structured my weekly log to track my onboarding, AWS hands-on foundational labs, AWS Skill Builder courses, technical community events, and upcoming team project milestones.
 
 Up to the end of **Week 8**, I have built my foundational knowledge of AWS services, configured my AWS environment and cost controls, participated in technical community events, and completed two AWS Skill Builder courses: **AWS Cloud Practitioner Essentials** and **Data Engineering on AWS - Foundations**. Weeks 9 to 12 will be continuously updated as my team completes the Proposal, group Blogs, and final Workshop.
 
