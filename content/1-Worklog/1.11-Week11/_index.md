@@ -1,57 +1,27 @@
 ---
 title: "Week 11 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-12-14
+weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 11 Objectives
 
-### Week 11 Objectives:
+* Verify end-to-end live data integration between Member 1 (Ingestion), Member 2 (ETL Worker), and Member 3 (DynamoDB + Public REST API + CloudFront Web Dashboard), and configure **Amazon QuickSight** multi-account SCP/IAM permissions and FinOps controls for Member 4.
+* Capture AWS Console and live HTTPS demo screenshots and complete bilingual documentation for **Workshop Section 5.4** (`5.4.1`-`5.4.6`).
+* Meet with all 4 team members from Wednesday to Friday to merge all 3 group Blog posts and all 4 Workshop sections, review the entire report website, and submit on **Saturday evening, December 19, 2026**.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon – Tue | - Verified live hourly data written by Member 2 into `aqi_city` (10 items / 28.5 KB across 5 cities) and confirmed live CloudFront dashboard (`https://d3jno4jzd8ctqc.cloudfront.net`) rendering real readings (`14.18 ms` Lambda latency, `208 ms` total load) <br> - Resolved Organizations SCP `us-east-1` denial and configured **Amazon QuickSight** permissions (`TV4QuickSightAthenaPolicy`, standard `Admin`/`Author` seats, and FinOps guardrails) for Member 4 (`5.4.6`), capturing Console and Web screenshots | 14/12/2026 | 15/12/2026 | [Live Demo Dashboard](https://d3jno4jzd8ctqc.cloudfront.net) <br> [Workshop 5.4.5](/5-workshop/5.4-api-web/5.4.5-demo-testing-cleanup/) <br> [Workshop 5.4.6](/5-workshop/5.4-api-web/5.4.6-quicksight/) |
+| Wed – Fri | - Held full 4-member team syncs to consolidate and merge all **3 group Blog posts** (`3-BlogsPosted`) and merge all **4 members' Workshop sections** (`5.1`–`5.5`, including my Section `5.4.1`–`5.4.6` bilingual documentation) | 16/12/2026 | 18/12/2026 | [Workshop Section 5.4](/5-workshop/5.4-api-web/) <br> [Blogs Posted](/3-blogsposted/) |
+| Sat | - Reviewed all bilingual pages, sidebar navigation, images, and links across the report website <br> - Verified GitHub Actions deployment and submitted the final report on **Saturday, December 19, 2026** | 19/12/2026 | 19/12/2026 | [FCAJ Project Rules](https://hcm-rules.awsfcaj.com/project/content) |
 
+### Week 11 Achievements
 
-### Week 11 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Confirmed real end-to-end live data flowing hourly from Ingestion → ETL Worker → `aqi_city` → `urban-aqi-query-lambda` (`14.18 ms`) → API Gateway → CloudFront HTTPS Web Dashboard, and enabled Amazon QuickSight safely for Member 4.
+* Completed bilingual documentation for **Workshop Section 5.4** (`5.4.1`–`5.4.6`) and collaborated with all 4 teammates to merge the 3 Blogs and full Workshop report.
+* Completed full bilingual verification and submitted the final report on **December 19, 2026**.

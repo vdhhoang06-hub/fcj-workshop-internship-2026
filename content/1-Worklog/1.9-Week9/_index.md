@@ -1,57 +1,27 @@
 ---
 title: "Week 9 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-30
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 9 Objectives
 
-### Week 9 Objectives:
+* Finalize the 4-layer architecture outline, cost-optimization strategy, and Git branching workflow (`main`, `dev`, `feat/...`) for our **Serverless Urban AQI & Weather Data Lakehouse** project.
+* Review the AWS services required for my assigned Serving Layer (DynamoDB, AWS Lambda, API Gateway, Private S3 + CloudFront OAC, and IAM Least Privilege).
+* Design the `aqi_city` DynamoDB schema contract for Member 2, assist with historical data ingestion, and start building the `03-api-web/` implementation.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon – Tue | - Finalized the 4-layer project outline (`Serverless Urban AQI & Weather Data Lakehouse on AWS`) and Git PR rules (`feat/03-api-web` → `dev` → `main`) <br> - Reviewed all AWS services needed for Member 3's Serving Layer: **DynamoDB On-Demand**, **AWS Lambda (Python 3.12)**, **API Gateway REST (Proxy Integration + Throttling)**, **Private S3 + CloudFront OAC**, and **IAM Least Privilege** | 30/11/2026 | 01/12/2026 | [AWS Well-Architected Cost Optimization](https://aws.amazon.com/architecture/well-architected/) <br> [Amazon API Gateway Docs](https://docs.aws.amazon.com/apigateway/) |
+| Wed – Thu | - Designed the `aqi_city` DynamoDB schema (`PK: city`, `SK: type` with `CURRENT` and `HISTORY_24H`, null-safe pollutants) and wrote the DynamoDB schema contract (including `to_ddb_value()` Decimal conversion) for Member 2 <br> - Assisted with batch historical data collection via `01-ingestion/02_download_openaq.py --part 3` (8 stations, downloading more than 1,000 `.csv.gz` measurement files) | 02/12/2026 | 03/12/2026 | [Amazon DynamoDB Developer Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/) |
+| Fri | - Started hands-on implementation on branch `feat/03-api-web`: set up the `03-api-web/` directory structure, authored the Least-Privilege IAM policy (`iam/query_lambda_policy.json`), prepared sample seed payloads, and began writing the Query Lambda handler | 04/12/2026 | 04/12/2026 | [AWS IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) |
 
+### Week 9 Achievements
 
-### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Reviewed and solidified how Serving Layer AWS services connect together cleanly in a cost-effective architecture.
+* Delivered a clear **DynamoDB Contract** enabling Member 2 (ETL Worker) and Member 3 (API & Web) to develop in parallel without schema mismatches.
+* Assisted with collecting **more than 1,000 historical OpenAQ measurement files** across 8 stations in batch 3/4 and kicked off initial coding on branch `feat/03-api-web`.

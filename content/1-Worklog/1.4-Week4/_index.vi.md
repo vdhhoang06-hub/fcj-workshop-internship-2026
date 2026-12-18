@@ -1,59 +1,29 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
+### Mục tiêu tuần 4
 
-### Mục tiêu tuần 4:
+* Bắt đầu lộ trình tự học bài bản trên nền tảng **AWS Skill Builder**, trọng tâm là khóa học **AWS Cloud Practitioner Essentials**.
+* Tham gia sự kiện **First Cloud AI Journey: Community Day (FCAJ Community Day)** để học hỏi kinh nghiệm thực tế từ các chuyên gia và anh chị cựu thực tập sinh về kiến trúc Serverless, Agentic AI trong SDLC, Amazon SQS và các nguồn tài nguyên dành cho sinh viên.
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+### Các công việc đã triển khai trong tuần
 
-### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| --- | --- | --- | --- | --- |
+| Thứ 3 | - Khám phá danh mục khóa học nhập môn trên AWS Skill Builder <br> - Đăng ký và bắt đầu học khóa **AWS Cloud Practitioner Essentials** (Giới thiệu AWS, lợi ích điện toán đám mây, các dịch vụ Compute cốt lõi) | 27/10/2026 | 27/10/2026 | [AWS Skill Builder - Get Started](https://skillbuilder.aws/category/getstarted) <br> [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| Thứ 4 – Thứ 6 | - Tiếp tục học các chương về Hạ tầng toàn cầu (Global Infrastructure: Region, Availability Zone, Edge Location) và Mạng (Networking) trong khóa AWS Cloud Practitioner Essentials | 28/10/2026 | 30/10/2026 | [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| Thứ 7 | - Tham dự sự kiện **First Cloud AI Journey: Community Day** (08:30 – 12:30 tại tòa nhà Bitexco Financial Tower, Quận 1, TP.HCM) <br> - Ghi chép chi tiết 6 phiên chia sẻ: lộ trình học AWS & Student Verification, Software Factory với Agentic AI, kinh nghiệm làm Web Game Serverless, AWS Lambda Web Function/Adapter, hệ thống bất đồng bộ với Amazon SQS và đóng góp mã nguồn mở | 31/10/2026 | 31/10/2026 | [Báo cáo chi tiết Sự kiện 3](/vi/4-eventparticipated/4.3-event3/) |
 
+### Kết quả đạt được tuần 4
 
-### Kết quả đạt được tuần 4:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+* Chính thức triển khai việc học **AWS Cloud Practitioner Essentials** trên **AWS Skill Builder** và hoàn thành các học phần đầu về khái niệm đám mây, dịch vụ tính toán và hạ tầng toàn cầu.
+* Tham gia trọn vẹn sự kiện **FCAJ Community Day** và đúc kết được nhiều kinh nghiệm thực tiễn:
+  * Biết cách xác thực tài khoản sinh viên (**Student Verification**) để tiếp cận các nguồn tài nguyên học tập chính hãng của AWS.
+  * Nắm được các lỗi thực tế cần tránh khi triển khai Serverless (lỗi polling giữa Lambda và SQS gây tốn requests, gộp chung IAM Role, lưu secret trực tiếp vào biến môi trường) và tầm quan trọng của IaC (AWS CDK/CloudFormation).
+  * Hiểu rõ cơ chế tách rời hệ thống bất đồng bộ với **Amazon SQS** (Standard vs. FIFO, Visibility Timeout, Long Polling, Dead Letter Queue).
+* Tổng hợp và chia sẻ lại ghi chú sự kiện cho các bạn cùng lớp để cùng tránh các lỗi phổ biến khi thực hành AWS.

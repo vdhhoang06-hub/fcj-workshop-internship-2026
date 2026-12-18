@@ -1,57 +1,28 @@
 ---
 title: "Week 2 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 2 Objectives
 
-### Week 2 Objectives:
+* Strengthen hands-on knowledge of AWS Identity and Access Management (IAM) security best practices.
+* Explore core compute, networking, and object storage services on AWS: Amazon EC2, Amazon VPC, and Amazon S3.
+* Practice organizing study notes and maintaining clean resource teardown habits after lab exercises.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Mon – Tue | - Reviewed AWS IAM concepts in greater depth: IAM Users, Groups, Roles, Policies, and the Principle of Least Privilege <br> - Enabled Multi-Factor Authentication (MFA) and checked account security recommendations | 12/10/2026 | 13/10/2026 | [AWS IAM Study Group Lab](https://000002.awsstudygroup.com/) <br> [AWS IAM Documentation](https://docs.aws.amazon.com/iam/) |
+| Wed – Thu | - Studied Amazon EC2 fundamentals: instance types, AMIs, Key Pairs, Security Groups, and Amazon EBS volumes <br> - Learned Amazon VPC networking basics: CIDR blocks, public vs. private subnets, Internet Gateway, and Route Tables | 14/10/2026 | 15/10/2026 | [AWS Study Group](https://cloudjourney.awsstudygroup.com/) <br> [Amazon EC2 Documentation](https://docs.aws.amazon.com/ec2/) |
+| Fri | - Explored Amazon S3 core concepts: buckets, objects, storage classes, versioning, and access control policies <br> - Reviewed cost implications of running instances/storage and verified zero unexpected billing in AWS Budgets | 16/10/2026 | 16/10/2026 | [Amazon S3 Documentation](https://docs.aws.amazon.com/s3/) |
 
+### Week 2 Achievements
 
-### Week 2 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Consolidated core **IAM** security habits (avoiding root user for daily tasks, using MFA, understanding IAM Roles vs. Users).
+* Understood how **Amazon EC2** interacts with **VPC**, **Security Groups**, and **EBS** to host workloads securely.
+* Gained foundational understanding of **Amazon S3** as the backbone object storage service on AWS (especially relevant for my Data Engineering focus on data lakes).
+* Maintained clean resource clean-up and verified billing status using **AWS Budgets**.
