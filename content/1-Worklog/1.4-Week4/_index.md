@@ -1,57 +1,29 @@
 ---
 title: "Week 4 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
+### Week 4 Objectives
 
-### Week 4 Objectives:
+* Start structured self-paced learning on **AWS Skill Builder**, focusing on **AWS Cloud Practitioner Essentials**.
+* Participate in **First Cloud AI Journey: Community Day (FCAJ Community Day)** to learn from industry engineers and former interns about Serverless architectures, Agentic AI in SDLC, SQS, and AWS student benefits.
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+### Tasks Carried Out This Week
 
-### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Tue | - Explored the Getting Started learning catalog on AWS Skill Builder <br> - Enrolled in and started studying **AWS Cloud Practitioner Essentials** (Introduction to AWS, Cloud Computing benefits, Compute in the Cloud) | 27/10/2026 | 27/10/2026 | [AWS Skill Builder - Get Started](https://skillbuilder.aws/category/getstarted) <br> [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| Wed – Fri | - Continued studying **AWS Cloud Practitioner Essentials** modules on Global Infrastructure, Regions, Availability Zones, Edge Locations, and Networking | 28/10/2026 | 30/10/2026 | [AWS Cloud Practitioner Essentials](https://skillbuilder.aws/learn/94T2BEN85A/aws-cloud-practitioner-essentials/8D79F3AVR7) |
+| Sat | - Attended **First Cloud AI Journey: Community Day** (08:30 – 12:30 at Bitexco Financial Tower, District 1, HCMC) <br> - Took detailed notes across all 6 sessions: AWS roadmap & Student Verification, Software Factory with Agentic AI, Serverless Web Game lessons, AWS Lambda Web Function/Adapter, Asynchronous systems with Amazon SQS, and Open Source contribution | 31/10/2026 | 31/10/2026 | [Event 3 Summary Report](/4-eventparticipated/4.3-event3/) |
 
+### Week 4 Achievements
 
-### Week 4 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* Officially began the **AWS Cloud Practitioner Essentials** curriculum on **AWS Skill Builder** and completed the opening modules on Cloud concepts, Compute, and Global Infrastructure.
+* Attended **FCAJ Community Day** and acquired practical insights on:
+  * How to perform **Student Verification** on AWS Builder Center to unlock student learning benefits.
+  * Real-world pitfalls when working with Serverless services (Lambda + SQS polling costs, Least Privilege IAM per function, using Parameter Store / Secrets Manager instead of plain environment variables, and IaC with AWS CDK).
+  * Asynchronous decoupling patterns with **Amazon SQS** (Standard vs. FIFO queues, Visibility Timeout, Long Polling, and Dead Letter Queue).
+* Shared notes from FCAJ Community Day with classmates to help them avoid common AWS lab mistakes and claim student learning resources.
